@@ -2,7 +2,7 @@
 
 An animal detection and segmentation project built with [Ultralytics YOLO11](https://github.com/ultralytics/ultralytics) and OpenCV. It includes a YOLO11n model fine-tuned on an animal detection dataset sourced from Roboflow, along with separate demonstrations using pretrained YOLO11 detection and segmentation models.
 
-> Project Background: Initially developed during the final week of my AI Engineer Internship at Nirikshan AI and later extended independently by fine-tuning the YOLO11n model on an animal detection dataset from Roboflow.
+> **Project Background:** Initially developed during the final week of my AI Engineer Internship at Nirikshan AI and later extended independently by fine-tuning the YOLO11n model on an animal detection dataset from Roboflow.
 
 ## Overview
 
@@ -17,6 +17,21 @@ The fine-tuned detection model and pretrained models are separate. Results are l
 ## Fine-Tuned Detection Model
 
 The YOLO11n model was fine-tuned on an animal detection dataset sourced from **Roboflow**.
+
+### Dataset
+
+- **Platform:** [Roboflow](https://roboflow.com/)
+- **Workspace:** `animal-detection-using-yolov8`
+- **Dataset project:** `animal-detection-using-yolov8`
+- **Version:** 6
+- **Export format:** YOLOv11
+
+| Split | Images |
+|---|---:|
+| Train | 3,669 |
+| Validation | 533 |
+| Test | 1,042 |
+| **Total** | **5,244** |
 
 ### Dataset Classes
 
@@ -40,14 +55,17 @@ The YOLO11n model was fine-tuned on an animal detection dataset sourced from **R
 | Model | YOLO11n |
 | Training epochs | 50 |
 | Training hardware | NVIDIA Tesla T4 |
-| Test images | 525 |
-| Test instances | 601 |
+
+### Evaluation Metrics
+
+| Metric | Result |
+|---|---:|
 | Precision | 92.23% |
 | Recall | 86.71% |
 | mAP@50 | 90.48% |
 | mAP@50-95 | 72.29% |
 
-*Metrics are from object detection evaluation on the test dataset.*
+*These are the evaluation metrics recorded for the fine-tuning run.*
 
 ### Detection Results
 
@@ -76,22 +94,6 @@ These additional examples were generated using the **pretrained YOLO11 detection
 | Dog | Zebra |
 |---|---|
 | ![Dog](images/pretrained_model/output_image_dog.jpg) | ![Zebra](images/pretrained_model/output_image_zebra.jpg) |
-
-### Dataset
-
-- Platform: [Roboflow](https://roboflow.com/)
-- Workspace: `animal-detection-using-yolov8`
-- Dataset: `animal-detection-using-yolov8`
-- Version: 6
-- Export format: YOLOv11
-- Total images: 5,244
-
-| Split | Images |
-|---|---:|
-| Train | 3,669 |
-| Validation | 533 |
-| Test | 1,042 |
-
 
 ## Instance Segmentation
 
