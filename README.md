@@ -77,6 +77,22 @@ These additional examples were generated using the **pretrained YOLO11 detection
 |---|---|
 | ![Dog](images/pretrained_model/output_image_dog.jpg) | ![Zebra](images/pretrained_model/output_image_zebra.jpg) |
 
+### Dataset
+
+- Platform: [Roboflow](https://roboflow.com/)
+- Workspace: `animal-detection-using-yolov8`
+- Dataset: `animal-detection-using-yolov8`
+- Version: 6
+- Export format: YOLOv11
+- Total images: 5,244
+
+| Split | Images |
+|---|---:|
+| Train | 3,669 |
+| Validation | 533 |
+| Test | 1,042 |
+
+
 ## Instance Segmentation
 
 The segmentation implementation uses the pretrained `yolo11n-seg.pt` model.
