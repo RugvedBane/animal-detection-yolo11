@@ -2,6 +2,8 @@
 
 An animal detection and segmentation project built with [Ultralytics YOLO11](https://github.com/ultralytics/ultralytics) and OpenCV. It includes a YOLO11n model fine-tuned on an animal detection dataset sourced from Roboflow, along with separate demonstrations using pretrained YOLO11 detection and segmentation models.
 
+> Project Background: Initially developed during the final week of my AI Engineer Internship at Nirikshan AI and later extended independently by fine-tuning the YOLO11n model on an animal detection dataset from Roboflow.
+
 ## Overview
 
 The project covers three workflows:
